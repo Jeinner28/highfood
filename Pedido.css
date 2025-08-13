@@ -1,0 +1,749 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Fondo */
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://ext.same-assets.com/3802395932/848889478.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Modal overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Tarjeta de bienvenida */
+.welcome-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo en bienvenida */
+.welcome-card .logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Título y subtítulo */
+.welcome-card h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #3c2314;
+    margin-bottom: 10px;
+}
+
+.welcome-card .subtitle {
+    font-size: 14px;
+    color: #979797;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* Información de bienvenida */
+.welcome-info {
+    text-align: left;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.welcome-info p {
+    margin-bottom: 10px;
+    color: #3c2314;
+}
+
+.welcome-info strong {
+    font-weight: 600;
+}
+
+/* Botón de inicio */
+.btn-start {
+    background: #ff8c42;
+    color: rgb(254, 253, 253);
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 140, 66, 0.3);
+    text-decoration: none;
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    text-align: center;
+}
+
+.btn-start:hover {
+    background: #e67c32;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 140, 66, 0.4);
+}
+
+/* Header */
+.header {
+    background: rgb(255, 254, 254);
+    padding: 30px 0;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenido del header */
+.header-content {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header-logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+/* Títulos y rating en header */
+.header-info h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3c2314;
+    margin-bottom: 5px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.stars {
+    display: flex;
+    gap: 2px;
+}
+
+.stars img {
+    width: 16px;
+    height: 16px;
+}
+
+.rating-text {
+    font-size: 14px;
+    color: #666;
+    margin-left: 5px;
+}
+
+.header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #3c2314;
+    margin-bottom: 15px;
+}
+
+/* Descripción */
+.description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Ubicación y redes sociales */
+.location {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.location p {
+    color: #666;
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover img {
+    transform: scale(1.2);
+}
+
+/* Contenido principal */
+.main-content {
+    padding: 20px 0;
+}
+
+/* Secciones de menú */
+.menu-section {
+  background: rgb(255, 255, 255);
+  padding: 30px 0;
+  margin: 10px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow-x: auto; /* Habilita el scroll horizontal */
+}
+
+.menu-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #3c2314;
+    margin-top: 15px;
+    text-align: center;
+    padding: 30px;
+}
+
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  padding: 0 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; /* Suaviza el scroll en móviles */
+  
+  /* Ocultar la barra de desplazamiento en navegadores WebKit (Chrome, Safari, Edge) */
+  scrollbar-width: none; /* Para Firefox */
+  -ms-overflow-style: none; /* Para IE y Edge */
+}
+
+/* Para navegadores WebKit (Chrome, Safari, Edge) */
+.cards-container::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+
+
+
+.product-card {
+  flex: 0 0 auto;
+  width: 280px;
+  min-height: 350px;
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  scroll-snap-align: start;
+  padding: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.44);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Imagen del producto */
+.product-card img {
+    width: 100%;
+    height: 200px; /* Mantener proporción */
+    object-fit: contain; /* Sin recortes */
+    border-radius: 15px;
+    display: block;
+    margin-top: 50px;
+}
+
+/* Información del producto */
+.product-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #3c2314;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ff8c42;
+    margin-bottom: 15px;
+}
+
+/* Botón agregar */
+.btn-add {
+    background: #ff8c42;
+    color: white;
+    border: none;
+    width: 100%;
+    max-width: 300px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.btn-add:hover {
+    background: #e67c32;
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+/* Sección del formulario de pedido */
+/* Ocultar el formulario inicialmente */
+#form {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s, transform 0.5s;
+  transform: translateY(20px);
+}
+#form.show {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+
+
+
+.order-form-section {
+    margin: 20px;
+}
+
+.order-form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.order-form h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3c2314;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Grupos del formulario */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #3c2314;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #ff8c42;
+}
+
+/* Textarea del pedido */
+textarea#orderNote {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+/* Sección del carrito */
+.cart-section {
+    margin: 10px;
+}
+
+.cart-summary {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.cart-summary h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3c2314;
+    margin-bottom: 20px;
+}
+
+/* Items del carrito */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-name {
+    font-weight: 600;
+    color: #3c2314;
+}
+
+.cart-item-price {
+    color: #666;
+    font-size: 14px;
+}
+
+.cart-item-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-btn {
+    background: #f0f0f0;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.quantity-btn:hover {
+    background: #ff8c42;
+    color: white;
+}
+
+.quantity {
+    font-weight: 600;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* Totales del carrito */
+.cart-totals {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+}
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.final-total {
+    font-weight: 700;
+    font-size: 18px;
+    color: #3c2314;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+/* Mínimo de pedido */
+.minimum-order {
+    background: #fff3cd;
+    color: #856404;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Botón para ordenar */
+.btn-order {
+    width: 100%;
+    background: #ff8c42;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.btn-order:hover {
+    background: #e67c32;
+    transform: translateY(-2px);
+}
+
+.btn-order:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Aviso de WhatsApp */
+.whatsapp-notice {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+    background: white;
+    margin: 20px;
+    padding: 40px 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenido del footer */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Enlaces en footer */
+.footer-links h4,
+.footer-social h4 {
+    color: #3c2314;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #ff8c42;
+}
+
+/* Redes sociales en footer */
+.footer-social .social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-social .social-links a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-social .social-links a:hover {
+    color: #ff8c42;
+}
+
+/* Pie de página */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    color: #666;
+}
+
+/* Responsividad general */
+@media (max-width: 768px) {
+    /* Ajustes en pantallas medianas y pequeñas */
+    .container {
+        padding: 0 15px;
+    }
+
+    .header,
+    .menu-section,
+    .order-form,
+    .cart-summary,
+    .footer {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    /* Tarjeta bienvenida */
+    .welcome-card {
+        padding: 30px 20px;
+    }
+
+    .welcome-card h1 {
+        font-size: 24px;
+    }
+
+    /* Header */
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-logo {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 15px;
+    }
+
+    /* Títulos en header */
+    .header h2 {
+        font-size: 24px;
+    }
+
+    /* Grid de productos */
+    .products-grid {
+        gap: 20px;
+    }
+
+    /* Ubicación y redes sociales */
+    .location {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* Para pantallas muy pequeñas (móviles) */
+@media (max-width: 480px) {
+    /* Tarjeta bienvenida */
+    .welcome-card {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    /* Tarjetas de producto */
+    .product-card {
+        padding: 15px;
+    }
+
+    /* Inputs y selects */
+    .form-group input,
+    .form-group select {
+        padding: 10px 12px;
+    }
+
+    /* Botón de orden */
+    .btn-order {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    /* Logo y contenido en header */
+    .header-logo {
+        width: 120px;
+        height: 120px;
+    }
+}

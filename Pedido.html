@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Food | La Guaira - MENÚ</title>
+    <meta name="description" content="Pide lo que desees (delivery, domicilio) donde quiera que estes, tenemos hamburguesas, pizzas, perros calientes y postres para todos los gustos.">
+    <link rel="stylesheet" href="Pedido.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- Welcome Modal -->
+    <div id="welcomeModal" class="modal-overlay">
+        <div class="welcome-card">
+            <div class="logo">
+                <img src="Logo.PNG" alt="Don Manuel Grill Logo">
+            </div>
+            <h1>High Food | La Guaira</h1>
+            <p class="subtitle">HACER PEDIDO ONLINE</p>
+
+            <div class="welcome-info">
+                <p><strong>Bienvenidos, nuestro horario de atención es de</strong></p>
+                <p>Viernes - Domingo 5:00 PM a 12:00 PM.</p>
+                <p>Al finalizar su pedido presione el botón "Hacer Pedido" y corrobore que su orden sea enviada a nuestro whatsapp.</p>
+            </div>
+
+            <button class="btn-start" onclick="startOrder()">Comenzar →</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" style="display: none;">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <img src="Logo.PNG" alt="Don Manuel Grill Logo" class="header-logo">
+                    <div class="header-info">
+                        <h1>High Food | La Guaira</h1>
+                        <div class="rating">
+                            <span class="stars">
+                                <img src="https://ext.same-assets.com/3802395932/915061654.svg" alt="star">
+                                <img src="https://ext.same-assets.com/3802395932/371935784.svg" alt="star">
+                                <img src="https://ext.same-assets.com/3802395932/3710973360.svg" alt="star">
+                                <img src="https://ext.same-assets.com/3802395932/3435869051.svg" alt="star">
+                                <img src="https://ext.same-assets.com/3802395932/4205966615.svg" alt="star">
+                            </span>
+                            <span class="rating-text">(4,75/5)</span>
+                        </div>
+                    </div>
+                </div>
+                <h2>REALIZAR UN PEDIDO</h2>
+                <p class="description">Pide lo que desees (delivery, domicilio) donde quiera que estes, tenemos hamburguesas, pizzas, perros calientes y postres para todos los gustos.</p>
+                <div class="location">
+                    <p>Venezuela, La Guaira, Caribe, Los Corales, Calle 17A. Casa Blanca</p>
+                    <div class="social-links">
+                        <a href="#"><img src="https://ext.same-assets.com/3802395932/104425430.svg" alt="Facebook"></a>
+                        <a href="https://www.instagram.com/highfood_lg/" target="_blank"><img src="https://ext.same-assets.com/3802395932/2990564635.svg" alt="Instagram"></a>
+                        <a href="#"><img src="https://ext.same-assets.com/3802395932/591267749.svg" alt="TikTok"></a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+                <!-- Combos -->
+<div class="menu-section">
+  <h2>COMBOS</h2>
+  <div class="cards-container">
+    
+      <!-- Primera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="" alt="Sin imagen" />
+        <div class="product-info">
+          <h3>Sin Stock</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 0.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Sin Stock', 0)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Segunda carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="" alt="Sin imagen" />
+        <div class="product-info">
+          <h3>Sin Stock</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 0.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Sin Stock', 0)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Tercera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="" alt="Sin imagen" />
+        <div class="product-info">
+          <h3>Sin Stock</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 0.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Sin Stock', 0)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Cuarta carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="" alt="Sin imagen" />
+        <div class="product-info">
+          <h3>Sin Stock</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 0.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Sin Stock', 0)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Quinta carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="" alt="Sin imagen" />
+        <div class="product-info">
+          <h3>Sin Stock</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 0.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Sin Stock', 0)">Añadir al carrito</button>
+        </div>
+      </div>
+
+      
+  </div>
+
+  <h2>HAMBURGUESAS</h2>
+  <div class="cards-container">
+
+      <!-- Primera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="meatburguer2.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Especial de Carne</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 5.50
+            </div>
+              <button class="btn-add" onclick="addToCart('Hamburguesa de carne', 5.5)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Segunda carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="doble-meat-burguer.png" alt="Doble Carne" />
+        <div class="product-info">
+          <h3>Doble Carne</h3>
+          <p><b>Ingredientes:</b> Doble carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 7.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Doble Carne', 7)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Tercera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="chickenburguer.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Chicken Burguer</h3>
+          <p><b>Ingredientes:</b> Pollo a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 6.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Chicken Burguer', 6)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Cuarta carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="mixburguer.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Mixta Burguer</h3>
+          <p><b>Ingredientes:</b> Carne y pollo a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 7.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Mixta Burguer', 7)">Añadir al carrito</button>
+        </div>
+      </div>
+
+      
+  </div>
+
+
+
+
+
+
+
+  <h2>ALITAS</h2>
+  <div class="cards-container">  
+
+      <!-- Primera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="Alitas.png" alt="Alitas" />
+        <div class="product-info">
+          <h3>8 Piezas de alitas</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 5.0
+            </div>
+              <button class="btn-add" onclick="addToCart('8 Piezas de alitas', 5)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Segunda carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="20-alitas.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>20 Piezas de alitas</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 10
+            </div>
+              <button class="btn-add" onclick="addToCart('20 Piezas de alitas', 15)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Tercera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="alitas-papas-nestea.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>8 Piezas de alitas + Papas Fritas + Nestea</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 8.00
+            </div>
+              <button class="btn-add" onclick="addToCart('8 Alitas, Papas y Nestea', 8)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Cuarta carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="20-alitas-papas-nestea.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>20 Alitas + Papas Fritas + Nestea</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 12.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Hamburguesa de carne', 5.5)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+
+      <!-- Cuarta carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="40-alitas-papas-2nestea.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>40 Alitas + Papas Fritas + 2 Nestea</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 20.00
+            </div>
+              <button class="btn-add" onclick="addToCart('40 Alitas con papas y 2 nestea', 20)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+  </div>
+
+
+
+  <h2>OTROS</h2>
+  <div class="cards-container">  
+
+      <!-- Primera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="clubhouse.png" alt="Club House" />
+        <div class="product-info">
+          <h3>Club House</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 6.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Club House', 6)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Segunda carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="hotdog.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Hot Dog</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 2.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Hot Dog', 2)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Tercera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="cachapa.png" alt="Cachapa" />
+        <div class="product-info">
+          <h3>Cachapa</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 2.50
+            </div>
+              <button class="btn-add" onclick="addToCart('Cachapa', 2.5)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Tercera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="Papas-fritas.png" alt="Cachapa" />
+        <div class="product-info">
+          <h3>Ración de Papas Fritas</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 2.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Ración de Papas Fritas', 2)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      
+
+  </div>
+
+
+
+
+
+  <h2>BEBIDAS</h2>
+  <div class="cards-container">  
+
+      <!-- Primera carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="Nestea.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Nestea</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 1.00
+            </div>
+              <button class="btn-add" onclick="addToCart('Nestea', 1)">Añadir al carrito</button>
+        </div>
+      </div>
+
+
+      <!-- Segunda carta: sin badge -->
+      <div class="product-card">
+        <!-- <div class="top-badge">TOP</div> --> <!-- Comentado o eliminado -->
+        <img src="Coca-cola.png" alt="Pollo Crispy" />
+        <div class="product-info">
+          <h3>Coca-cola (355ml.)</h3>
+          <p><b>Ingredientes:</b> Carne a la parrilla, queso facilita, tomate, cebolla, lechuga, tocineta y salsa especial de la casa.</p>
+            <div class="price">
+              USD$ 1.50
+            </div>
+              <button class="btn-add" onclick="addToCart('Coca Cola 355ml', 1.5)">Añadir al carrito</button>
+        </div>
+      </div>
+
+      
+  </div>
+
+</div>
+
+
+
+
+<!-- Cart Summary -->
+<section class="cart-section">
+  <div class="cart-summary">
+    <h3>Unidades en carrito (<span id="cartCount">0</span>)</h3>
+      <div id="cartItems">
+        <!-- Cart items will appear here -->
+      </div>
+      <div class="cart-totals">
+        <div class="total-line">
+          <span>Subtotal:</span>
+          <span id="subtotal">USD$ 0.00</span>
+        </div>
+        <div class="total-line">
+          <span>Costo de despacho:</span>
+          <span id="shipping">USD$ 0.00</span>
+        </div>
+        <div class="total-line final-total">
+          <span>Total de tu orden:</span>
+          <span id="total">USD$ 0.00</span>
+        </div>
+      </div>
+    
+    <a href="#form" class="btn-start" id="buyButton">COMPRAR</a>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+                <!-- Order Form -->
+<section class="order-form-section" id="form">
+  <div class="order-form">
+    <h2>Completa los datos de tu pedido</h2>
+
+    <div class="form-group">
+      <label for="name">Nombre y apellido: (*)</label>
+      <input type="text" id="name" placeholder="Ej: Elza Pato" required>
+    </div>
+
+    <div class="form-group">
+      <label for="cedula">Número de Cédula: (*)</label>
+      <input type="text" id="cedula" placeholder="C.I XXXXXX" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Número de teléfono: (*)</label>
+      <input type="tel" id="phone" placeholder="Ej: +58 424-XXX-XXXX" required>
+    </div>
+
+    <div class="form-group">
+      <label for="orderType">¿Cómo desea su pedido? (*)</label>
+      <select id="orderType" required>
+        <option value="">Seleccione...</option>
+        <option value="delivery">Delivery</option>
+        <option value="pickup">Recoger en tienda</option>
+        <option value="Consumir en tienda">Consumir en tienda</option>
+      </select>
+    </div>
+
+
+    <div class="form-group">
+      <label for="paymentMethod">¿Método de Pago? (*)</label>
+      <select id="paymentMethod" required>
+        <option value="">Seleccione...</option>
+        <option value="Pago Movil">Pago Movil</option>
+        <option value="Efectivo">Efectivo</option>
+        <option value="Binance">Binance</option>
+        <option value="Paypal">Paypal</option>
+        <option value="Zelle">Zelle</option>
+      </select>
+    </div>
+
+
+    <div class="form-group">
+      <label for="orderNote">Nota adicional del pedido:</label>
+      <textarea id="orderNote" rows="4" placeholder="Ejemplo: Sin cebolla, entregar en portería, alergias, etc."></textarea>
+    </div>
+
+    <button class="btn-order" target="_blank" onclick="placeOrder()">Realizar Pedido</button>
+    <p class="whatsapp-notice">Se requerirá de Whatsapp móvil o web para enviar su orden.</p>
+
+  </div>
+
+                        
+</section>
+
+
+                
+            
+        
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="Logo.PNG" alt="High Food Logo">
+                        <p>Pide lo que desees (delivery, domicilio) donde quiera que estes, tenemos hamburguesas, pizzas, perros calientes y postres para todos los gustos.</p>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Conócenos</h4>
+                        <ul>
+                            <li><a href="#">Acerca de</a></li>
+                            <li><a href="#">Ver horario</a></li>
+                            <li><a href="#">Ver ubicación</a></li>
+                            <li><a href="#">Calificaciones</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-social">
+                        <h4>Redes sociales</h4>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/highfood_lg/" target="_blank">Instagram</a>
+                            <a href="#">Tiktok</a>
+                            <a href="#">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>High Food | La Guaira © 2025</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="Pedido.js"></script>
+</body>
+</html>

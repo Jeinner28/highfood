@@ -1,0 +1,336 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1f2937;
+            background-image: url('https://ext.same-assets.com/3802395932/2215092263.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            z-index: 1000;
+            width: 64px;
+            height: 64px;
+            background: #10b981;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .whatsapp-btn:hover {
+            background: #059669;
+            transform: scale(1.05);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .whatsapp-svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        .main-card {
+            width: 100%;
+            max-width: 448px;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-banner {
+            position: relative;
+            height: 300px;
+            z-index: -1;
+        }
+
+        .header-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .share-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 32px;
+            height: 32px;
+            background: rgba(255, 255, 255, 0.8);
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .share-btn:hover {
+            background: white;
+        }
+
+        .share-svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .content {
+            padding: 0 24px 24px 24px;
+            text-align: center;
+            z-index: 999;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            margin-top: -48px;
+            margin-bottom: 16px;
+        }
+
+        .logo {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            border: 4px solid white;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .restaurant-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            margin-bottom: 8px;
+        }
+
+        .star {
+            width: 16px;
+            height: 16px;
+        }
+
+        .star-filled {
+            fill: #fbbf24;
+            color: #fbbf24;
+        }
+
+        .star-empty {
+            fill: #d1d5db;
+            color: #d1d5db;
+        }
+
+        .rating-text {
+            font-size: 14px;
+            color: #4b5563;
+            margin-left: 8px;
+            text-decoration: underline;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #4b5563;
+            line-height: 1.6;
+            margin: 16px 8px;
+            text-align: justify;
+            font-size: 18px;
+        }
+
+        .schedule {
+            font-size: 14px;
+            color: #4b5563;
+            line-height: 1.6;
+            margin: 16px 8px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .location {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            font-size: 16px;
+            color: #4b5563;
+            margin-bottom: 24px;
+        }
+
+        .location-icon {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .location-text {
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .social-link {
+            transition: opacity 0.2s ease;
+        }
+
+        .social-link:hover {
+            opacity: 0.7;
+        }
+
+        .social-icon {
+            width: 28px;
+            height: 28px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .button-row {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn {
+            padding: 16px 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            flex: 1;
+            background: linear-gradient(to right, #fb923c, #f97316, #ea580c);
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(to right, #f97316, #ea580c, #dc2626);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            width: 44px;
+            padding: 12px;
+            background: white;
+            border: 2px solid #fb923c;
+            color: #f97316;
+        }
+
+        .btn-secondary:hover {
+            background: #fef3f2;
+        }
+
+        .btn-full {
+            width: 100%;
+            background: linear-gradient(to right, #fb923c, #f97316, #ea580c);
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-full:hover {
+            background: linear-gradient(to right, #f97316, #ea580c, #dc2626);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transform: translateY(-1px);
+        }
+
+        .clock-icon {
+            width: 20px;
+            height: 20px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 8px;
+            }
+            
+            .main-card {
+                max-width: 100%;
+            }
+            
+            .content {
+                padding: 0 16px 16px 16px;
+            }
+            
+            .restaurant-name {
+                font-size: 20px;
+            }
+            
+            .whatsapp-btn {
+                bottom: 16px;
+                left: 16px;
+                width: 56px;
+                height: 56px;
+            }
+            
+            .whatsapp-svg {
+                width: 28px;
+                height: 28px;
+            }
+        }
